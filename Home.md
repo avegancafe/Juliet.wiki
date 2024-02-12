@@ -1,0 +1,1 @@
+Welcome to the Juliet wiki! This is a relatively random smattering of useful information I've found with my config. A lot of it will probably be neovim related, I'll try to separate it by category.
