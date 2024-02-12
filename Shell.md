@@ -1,1 +1,1 @@
-keep
+-  Try running `ls --tree`. You don't need `tree`, the command I use as a replacement for `ls` called `eza` has that functionality.
