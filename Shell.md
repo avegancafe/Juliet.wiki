@@ -1,1 +1,1 @@
--  Try running `ls --tree`. You don't need `tree`, the command I use as a replacement for `ls` called `eza` has that functionality.
+-  Try running `ls --tree`. You don't need `tree`, the command I use as a replacement for `ls` called `eza` has that functionality. You can even specify the level of recursion with `ls --tree --level=2`
