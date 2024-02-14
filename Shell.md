@@ -2,7 +2,7 @@
 - `git` is aliased to `g`, with autocompletions enabled
 - `git b` is a cleaner `git branch` list view with some more useful information like how many commits ahead and behind a branch is
 
-<details><summary>`git b`</summary>
+<details><summary><code>git b</code></summary>
 <img width="1057" alt="image" src="https://github.com/avegancafe/Juliet/assets/2652762/5940fa65-7f5f-4edd-87ed-bcf3f714da12">
 </details>
 
