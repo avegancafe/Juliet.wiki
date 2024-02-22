@@ -3,4 +3,4 @@ Not sure how I want to lay this out yet, so here's some random things that I enj
 | Command | Explanation |
 |:--------|:----------|
 | `:WipeoutHiddenBuffers` | Delete all buffers not currently attached to a window |
-| `:IsolabeBuffer` | Delete all other buffers besides the current buffer |
+| `:IsolateBuffer` | Delete all other buffers besides the current buffer |
